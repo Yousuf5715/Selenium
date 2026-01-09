@@ -1,0 +1,21 @@
+import pytest
+
+
+def test_one():
+    import time
+    from selenium import webdriver
+    driver = webdriver.Chrome()
+    driver.implicitly_wait(10)
+    driver.get("https://www.amazon.in/")
+    time.sleep(5)
+    driver.close()
+
+def test_two():
+    import time
+    from selenium import webdriver
+    driver = webdriver.Chrome()
+    driver.implicitly_wait(10)
+    driver.get("https://www.olacabs.com/")
+    time.sleep(5)
+    driver.close()
+
